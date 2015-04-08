@@ -1,1 +1,1 @@
-DEH
+https://github.com/feliarana/G26/wiki/Entregas
