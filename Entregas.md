@@ -1,6 +1,8 @@
 
 # Entregas
 
+## Link PGP: https://github.com/feliarana/Paltita-Soft/blob/master/Entrega/PGP-G26-2015.pdf
+
 ##  Link Entrevista 1: https://github.com/feliarana/Paltita-Soft/blob/master/Entrega%201/Primera%20Entrega/1%C2%BAEntrevista-20-03-15.odt.pdf
 
 ## Link Entrevista 2: https://github.com/feliarana/Paltita-Soft/blob/master/Entrega%201/Primera%20Entrega/2%C2%BAEntrevista-27-03-15.pdf
