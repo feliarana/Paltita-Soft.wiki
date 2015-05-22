@@ -1,7 +1,11 @@
 
 # Entregas
 
+## Link Interfaces de Usuario: https://github.com/feliarana/Paltita-Soft/blob/master/Entrega%204/Dise%C3%B1o%20de%20Interfaces-G26-2015.pdf
+
 ## Link Riesgos: https://github.com/feliarana/Paltita-Soft/blob/master/Entrega%204/Riesgos-2015.pdf
+
+---------------------------------------------------------------------------------------------------------
 
 ## Link Diseño de datos: https://github.com/feliarana/Paltita-Soft/blob/master/Entrega%202/Modelo%20DER.pdf
 
